@@ -7,7 +7,7 @@ tags:
   - platform-engineering
   - agentic-ai
 description: "CI/CD was built for deterministic software: same input, same output, gate on green. Autonomous agent loops violate that premise. An opinion on which pipeline assumptions survive, which do not, and the guardrails platform teams should be building now."
-draft: true
+draft: false
 ---
 
 Opinion piece, stated as such: production agentic systems are young everywhere, and anyone claiming a settled playbook for operating them is selling something. But the collision course is visible enough to describe now, because it is a collision between two things I know well — the delivery pipelines platform teams have spent a decade perfecting, and software that no longer behaves like the software those pipelines assume.
