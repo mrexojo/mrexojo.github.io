@@ -1,33 +1,31 @@
 ---
-title: "Infrastructure as Code and Automation"
-description: "Terraform-based infrastructure and deployment automation that removes manual steps and stays maintainable after handover."
+title: "Reliability & recovery"
+description: "SLO, observability, incidents and proven restoration for cloud and AI platforms. What is demonstrated, not what is promised."
 tech:
   - Terraform
-  - Ansible
+  - Kubernetes
   - GitHub Actions
-  - Packer
-  - Python
-order: 2
+  - Ansible
+order: 3
 publishDate: 2026-07-02
 ---
 
 ## The problem this solves
 
-When every change depends on manual steps, specific people, or scattered documentation, the platform stops scaling with the team. Deployments become the bottleneck, environment drift becomes the norm, and onboarding a new engineer takes weeks instead of days.
+A platform is only as reliable as its last proven recovery. SLOs nobody watches, alerts nobody trusts and runbooks nobody has tested all fail the same way: at the worst moment. For AI platforms the stakes are the same, with GPU capacity and model serving added to the list of things that can break.
 
 ## What the engagement looks like
 
-I define the infrastructure in Terraform at the right level of abstraction: enough structure that changes are reviewable and repeatable, not so much that only the author can maintain it. Pipelines (GitHub Actions, GitLab CI, Azure DevOps) automate the path from merge to environment, with approvals and controls where they matter.
-
-In a recent freelance engagement I built the full development toolchain around Terraform and GitHub Actions — including the GitHub organization itself — which cut deployment time by roughly 40% and removed the manual environment errors that had been causing incidents. At Copado I built custom Terraform modules integrated with GKE, Cloud Storage, and Cloud SQL for a Salesforce DevOps platform; at Telefónica Foundation, the full IaC for a globally available platform with eight autoscaling groups and three HA clusters.
+SLOs are defined with the team, and alerts are tied to them so paging means something. Observability shows latency, errors, saturation and — for AI workloads — cost per token, so the team can see a problem before users report it. Incident practice covers roles, communication and decisions, so the next incident is handled rather than improvised. And recovery is proven by testing it: restore from backup, rebuild from Terraform, fail over — demonstrated, not assumed.
 
 ## Typical deliverables
 
-- Terraform codebase with module structure, state management, and CI integration.
-- Deployment pipelines with documented promotion and rollback paths.
-- Image and environment build automation (Packer, Ansible) where needed.
-- Documentation and a working session with the team that inherits it.
+- SLOs and alerting tied to them, with the thresholds and the reasoning behind them written down.
+- Observability for the platform: latency, errors, saturation and cost per token for AI workloads.
+- Incident roles, communication and runbooks the team has actually used.
+- A tested restoration procedure, with the evidence from the test and the gaps it found.
+- Handover documentation and a working session with the team that will run it.
 
 ## Who this is for
 
-Engineering managers whose teams lose time to manual deployments, and platform leads who inherited cloud infrastructure that only exists in the console. HashiCorp Terraform Certified Associate; I have also designed and delivered Terraform training for client teams.
+Engineering teams and platform leads who want reliability they can show, not just promise. The recovery work builds on infrastructure I have defined in Terraform — including full infrastructure as code for a globally available platform at Telefónica Foundation, and Terraform modules for a Salesforce DevOps platform at Copado — so restoration is a rebuild, not a hope. I am a HashiCorp Terraform Certified Associate.
