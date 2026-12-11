@@ -11,17 +11,17 @@ export const AI_CREDENTIAL = {
 export const SITE = {
   /** Site name — used in the header brand, <title>, and og:site_name. */
   title: 'Miguel Ramírez Exojo',
-  homeTitle: 'Cloud & AI Infrastructure Contractor',
+  homeTitle: 'AI infrastructure that stays under control',
   /** Default meta description for pages that don't set their own. */
   description:
-    'Cloud and AI infrastructure contractor in Spain. Remote B2B delivery across Europe: AWS, GCP, Azure, Terraform, FinOps and DevSecOps. NVIDIA NCA-AIIO certified.',
+    'I help engineering teams run LLM inference and agents on Kubernetes — with GPU cost, access, observability and failure modes measured before production. 19 years in Linux, cloud and platform engineering. NVIDIA NCA-AIIO. Remote B2B from Spain (CET).',
   /** Description of the RSS feed at /rss.xml. */
   rssDescription:
-    'Articles for engineering teams on cloud and AI infrastructure, architecture, automation, FinOps and DevSecOps.',
+    'Articles for engineering teams on LLM inference and agents on Kubernetes: GPU cost per token, access, observability, evaluations and recovery.',
   /** Default social share image, relative to the site root (see public/). */
   ogImage: '/og.jpg',
   /** Footer credit line. */
-  footerText: 'Cloud, AI infrastructure & DevSecOps — remote B2B from Spain.',
+  footerText: 'AI infrastructure that stays under control — remote B2B from Spain.',
 } as const;
 
 /** Header navigation. `href` is relative to the site root; the configured
