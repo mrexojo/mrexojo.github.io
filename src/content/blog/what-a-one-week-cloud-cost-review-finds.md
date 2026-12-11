@@ -53,4 +53,4 @@ It is the wrong purchase if your spend is already under active FinOps management
 
 ## If you are considering this
 
-The engagement shape: one to two weeks, read access, a findings report with each item priced by savings and implementation effort, and — if you want the second phase — the implementation itself, delivered as code. FinOps Certified Practitioner; certifications on the [Certifications](/certifications/) page.
+The engagement shape: one to two weeks, read access, a findings report with each item priced by savings and implementation effort, and — if you want the second phase — the implementation itself, delivered as code. FinOps Certified Practitioner; certifications and approach on the [Cloud Cost Optimization and FinOps](/works/cloud-cost-optimization-finops/) page.
