@@ -42,4 +42,4 @@ Applies once agent usage is multi-team, touches internal systems, or must answer
 
 ## If you want the groundwork done
 
-Routing agent traffic through a governed path, defining the RBAC and egress model, wiring cost attribution — this is cloud networking and FinOps discipline pointed at a new traffic class, and it is bounded work. Engagement shapes on the [Cloud Architecture and Migration](/works/cloud-architecture-and-migration/) and [Cloud Cost Optimization and FinOps](/works/cloud-cost-optimization-finops/) pages.
+Routing agent traffic through a governed path, defining the RBAC and egress model, wiring cost attribution — this is cloud networking and FinOps discipline pointed at a new traffic class, and it is bounded work. Engagement shapes on the [Inference platform, ready for production](/works/cloud-architecture-and-migration/) page.
