@@ -44,4 +44,4 @@ This applies to organizations with meaningful GPU spend on AWS or actively decid
 
 ## If you are considering this
 
-Re-running the numbers — commitments, repatriation cases, orchestration waste — is exactly the shape of a short FinOps engagement: one to two weeks, read access, findings priced by savings and effort. Details on the [Cloud Cost Optimization and FinOps](/works/cloud-cost-optimization-finops/) page.
+Re-running the numbers — commitments, repatriation cases, orchestration waste — is exactly the shape of a short FinOps engagement: one to two weeks, read access, findings priced by savings and effort. Details on the [services](/works/) page.
